@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE STUDIO</title>
+  <meta name="description" content="전문 촬영 공간과 감각적인 컨셉 룸을 제공하는 포토 스튜디오 웹사이트 (HTML5, CSS3, jQuery 반응형)" />
+  <meta property="og:title" content="THE STUDIO" />
+  <meta property="og:description" content="전문 촬영 공간과 감각적인 컨셉 룸을 제공하는 포토 스튜디오 웹사이트" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">본문 바로가기</a>
+
+  <!-- Header (3-Zone Top Bar) -->
+  <header class="site-header">
+    <div class="inner header-inner">
+      <a href="/index.html" class="brand-logo">THE STUDIO</a>
+
+      <nav class="main-nav" aria-label="주 메뉴">
+        <a href="/intro.html">스튜디오 소개</a>
+        <a href="#concepts">촬영 컨셉</a>
+        <a href="#portfolio">포트폴리오</a>
+        <a href="#location">오시는 길</a>
+      </nav>
+
+      <div class="header-action">
+        <a href="/reservation.html" class="btn-primary">촬영 예약</a>
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileDrawer">
+          <img src="/assets/aistudio/menu_cc0ede05.png" alt="메뉴 아이콘" />
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobileDrawer" class="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer-list" aria-label="모바일 메뉴">
+      <a href="/index.html" class="is-active">홈</a>
+      <a href="/intro.html">스튜디오 소개</a>
+      <a href="#concepts">촬영 컨셉</a>
+      <a href="#portfolio">포트폴리오</a>
+      <a href="#location">오시는 길</a>
+    </nav>
+    <a href="/reservation.html" class="btn-accent mobile-drawer-cta">촬영 예약하기</a>
+  </div>
+
+  <main id="mainContent">
+    <!-- Hero Visual -->
+    <section class="hero-section">
+      <img src="/assets/aistudio/main_54718f31.jpg" alt="소프트박스와 뷰티디시가 설치된 THE STUDIO 메인 촬영실" class="hero-bg" />
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="inner hero-content">
+        <p class="hero-kicker">CREATIVE PHOTO &amp; PRODUCTION SPACE</p>
+        <h1 class="hero-title">빛과 공간의 완성도를 높이는 프로페셔널 렌탈 스튜디오</h1>
+        <p class="hero-desc">
+          자연광 호리존부터 무대 조명 스테이지까지, 브랜드 룩북·제품·인물 화보에 최적화된 4가지 독립 컨셉 룸과 하이엔드 조명 장비를 제공합니다.
+        </p>
+        <div class="hero-actions">
+          <a href="/reservation.html" class="btn-accent">실시간 촬영 예약</a>
+          <a href="/intro.html" class="btn-hero-ghost">스튜디오 공간 보기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Core Services -->
+    <section class="section-block">
+      <div class="inner">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">STUDIO FEATURES</p>
+            <h2 class="section-title">촬영에만 집중할 수 있는 최적의 환경</h2>
+          </div>
+          <p class="section-subtitle">
+            초보자부터 상업 포토그래퍼까지 막힘 없이 작업할 수 있도록 공간 설계와 장비를 표준화했습니다.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-item">
+            <div class="service-icon-wrap">
+              <img src="/assets/aistudio/icon1_b7d74e95.png" alt="스튜디오 공간 및 라운지 아이콘" />
+            </div>
+            <h3 class="service-title">독립된 라운지 및 피팅 룸</h3>
+            <p class="service-desc">
+              모든 촬영 룸마다 전용 메이크업 테이블, 전신 거울, 스팀다리미가 구비된 프라이빗 대기 공간을 함께 제공합니다.
+            </p>
+          </article>
+
+          <article class="service-item">
+            <div class="service-icon-wrap">
+              <img src="/assets/aistudio/icon2_1acb93a4.png" alt="전문 조명 장비 아이콘" />
+            </div>
+            <h3 class="service-title">하이엔드 지속광 및 스트로보</h3>
+            <p class="service-desc">
+              고연색성 LED 지속광과 600W급 무선 스트로보, 옥타박스·뷰티디시 등 다양한 라이팅 액세서리를 기본 지원합니다.
+            </p>
+          </article>
+
+          <article class="service-item">
+            <div class="service-icon-wrap">
+              <img src="/assets/aistudio/icon3_4718d665.png" alt="다목적 컨셉 룸 아이콘" />
+            </div>
+            <h3 class="service-title">목적별 맞춤형 4개 컨셉 룸</h3>
+            <p class="service-desc">
+              따뜻한 원목 인테리어, 클래식 건축 홀, 어쿠스틱 다크 스테이지까지 프로젝트 무드에 맞춰 자유롭게 선택할 수 있습니다.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio Space Showcase -->
+    <section class="section-block section-surface">
+      <div class="inner">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">SPACE ARCHITECTURE</p>
+            <h2 class="section-title">여백과 질감이 살아있는 스튜디오 인테리어</h2>
+          </div>
+          <a href="/intro.html" class="btn-outline">전체 시설 자세히 보기</a>
+        </div>
+
+        <div class="intro-showcase-grid">
+          <article class="intro-feature-card">
+            <div class="intro-feature-media">
+              <img src="/assets/aistudio/intro1_e956725d.jpg" alt="헤링본 원목 바닥과 화이트 벤치, 대형 보드가 있는 메인 라운지" />
+            </div>
+            <div class="intro-feature-body">
+              <div>
+                <p class="intro-meta-line">메인 라운지 · 1층 A구역 · 층고 4.2m</p>
+                <h3 class="intro-feature-title">미니멀 갤러리 라운지 &amp; 보드 월</h3>
+                <p class="intro-feature-text">
+                  헤링본 원목 플로어와 대형 매트 블랙 보드가 조화를 이루어 인터뷰, 브랜드 스케치, 감성 스냅 촬영에 두루 활용됩니다.
+                </p>
+              </div>
+              <div>
+                <a href="/intro.html" class="concept-link">공간 규격 확인하기 →</a>
+              </div>
+            </div>
+          </article>
+
+          <div class="intro-side-stack">
+            <article class="intro-compact-card">
+              <div class="intro-compact-media">
+                <img src="/assets/aistudio/intro2_b268759c.jpg" alt="곡선형 아이보리 벽면과 가죽 스툴이 놓인 대기 공간" />
+              </div>
+              <div class="intro-compact-body">
+                <p class="intro-meta-line">커브드 월 · 1층 B구역</p>
+                <h3 class="intro-compact-title">아이보리 커브드 스튜디오</h3>
+                <p class="intro-compact-text">
+                  모서리 없는 곡선형 벽면과 따뜻한 우드 바닥으로 부드러운 그림자 표현이 가능합니다.
+                </p>
+              </div>
+            </article>
+
+            <article class="intro-compact-card">
+              <div class="intro-compact-media">
+                <img src="/assets/aistudio/3217-6_6133af99.png" alt="레드 가죽 소파와 하이엔드 스피커가 배치된 사운드 라운지" />
+              </div>
+              <div class="intro-compact-body">
+                <p class="intro-meta-line">프리미엄 룸 · 2층 C구역</p>
+                <h3 class="intro-compact-title">모던 레드 소파 &amp; 사운드 존</h3>
+                <p class="intro-compact-text">
+                  기하학적 패널 벽면과 강렬한 레드 소파, 하이파이 스피커로 화보 및 뮤직 콘텐츠를 연출합니다.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="studio-metrics-bar">
+          <div class="metric-cell">
+            <p class="metric-value">4개 룸</p>
+            <p class="metric-label">독립 컨셉 촬영 스튜디오</p>
+          </div>
+          <div class="metric-cell">
+            <p class="metric-value">160평</p>
+            <p class="metric-label">총 연면적 및 전용 주차 8대</p>
+          </div>
+          <div class="metric-cell">
+            <p class="metric-value">4.2m</p>
+            <p class="metric-label">하이 실링 개방형 층고</p>
+          </div>
+          <div class="metric-cell">
+            <p class="metric-value">09:00–22:00</p>
+            <p class="metric-label">연중무휴 사전 예약제 운영</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Concept Rooms Gallery with jQuery Filter Tabs -->
+    <section id="concepts" class="section-block">
+      <div class="inner">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">CONCEPT ROOMS</p>
+            <h2 class="section-title">프로젝트에 맞는 촬영 룸 선택</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="컨셉 룸 필터">
+            <button type="button" class="filter-tab-btn is-active" data-filter="all" role="tab" aria-selected="true">전체 공간</button>
+            <button type="button" class="filter-tab-btn" data-filter="natural" role="tab" aria-selected="false">자연광·인테리어</button>
+            <button type="button" class="filter-tab-btn" data-filter="stage" role="tab" aria-selected="false">무대·프로덕션</button>
+          </div>
+        </div>
+
+        <div class="concepts-grid" id="conceptsGrid">
+          <article class="concept-card" data-category="natural">
+            <div class="concept-thumb js-lightbox-trigger"
+                 data-src="/assets/aistudio/image1_349754e3.jpg"
+                 data-title="Room A. 내추럴 라이프스타일 존"
+                 data-meta="자연광 · 25평 · 제품 및 소품 촬영 최적화">
+              <img src="/assets/aistudio/image1_349754e3.jpg" alt="밀짚모자와 여행 노트, 조개 소품이 연출된 내추럴 촬영 룸" />
+            </div>
+            <div class="concept-body">
+              <p class="concept-meta">자연광 · 25평 · 최대 6인</p>
+              <h3 class="concept-title">Room A. 내추럴 썬라이트</h3>
+              <p class="concept-desc">
+                화이트 샌드 소품 테이블과 풍부한 자연 채광으로 코스메틱, 뷰티, 라이프스타일 제품 촬영에 적합합니다.
+              </p>
+              <div class="concept-footer">
+                <span class="concept-price">₩60,000 / 시간</span>
+                <a href="/reservation.html?room=roomA" class="concept-link">이 룸 예약하기 →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="concept-card" data-category="natural">
+            <div class="concept-thumb js-lightbox-trigger"
+                 data-src="/assets/aistudio/image2_8bfa5c60.jpg"
+                 data-title="Room B. 클래식 아키텍처 홀"
+                 data-meta="대형 채광창 · 45평 · 패션 룩북 및 웨딩 스냅">
+              <img src="/assets/aistudio/image2_8bfa5c60.jpg" alt="원목 회전 계단과 아치형 채광창이 있는 클래식 홀" />
+            </div>
+            <div class="concept-body">
+              <p class="concept-meta">클래식 홀 · 45평 · 최대 12인</p>
+              <h3 class="concept-title">Room B. 클래식 아키텍처</h3>
+              <p class="concept-desc">
+                우아한 곡선형 원목 계단과 대형 베이 윈도우가 어우러져 의류 룩북, 웨딩, 인물 화보에 깊이감을 더합니다.
+              </p>
+              <div class="concept-footer">
+                <span class="concept-price">₩90,000 / 시간</span>
+                <a href="/reservation.html?room=roomB" class="concept-link">이 룸 예약하기 →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="concept-card" data-category="natural">
+            <div class="concept-thumb js-lightbox-trigger"
+                 data-src="/assets/aistudio/image3_7d4e105d.jpg"
+                 data-title="Room C. 에디토리얼 우드 데스크"
+                 data-meta="인터뷰 · 20평 · 브랜드 콘텐츠 및 매거진">
+              <img src="/assets/aistudio/image3_7d4e105d.jpg" alt="다크 우드 테이블과 가죽 다이어리, 커피잔이 있는 에디토리얼 존" />
+            </div>
+            <div class="concept-body">
+              <p class="concept-meta">에디토리얼 · 20평 · 최대 5인</p>
+              <h3 class="concept-title">Room C. 에디토리얼 데스크</h3>
+              <p class="concept-desc">
+                빈티지 원목 테이블과 클래식 스테이셔너리 소품이 준비되어 인터뷰, 프로필, 브랜드 필름 촬영에 이상적입니다.
+              </p>
+              <div class="concept-footer">
+                <span class="concept-price">₩55,000 / 시간</span>
+                <a href="/reservation.html?room=roomC" class="concept-link">이 룸 예약하기 →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="concept-card" data-category="stage">
+            <div class="concept-thumb js-lightbox-trigger"
+                 data-src="/assets/aistudio/image4_f383cd98.jpg"
+                 data-title="Room D. 다크 스테이지 &amp; 스포트라이트"
+                 data-meta="블랙 암막 · 50평 · 뮤직비디오 및 특수 조명">
+              <img src="/assets/aistudio/image4_f383cd98.jpg" alt="블루 스포트라이트가 무대 바닥을 비추는 다크 스테이지 홀" />
+            </div>
+            <div class="concept-body">
+              <p class="concept-meta">다크 스테이지 · 50평 · 최대 15인</p>
+              <h3 class="concept-title">Room D. 스테이지 라이팅 홀</h3>
+              <p class="concept-desc">
+                완전 암막 방음 구조와 듀얼 스포트라이트, 포그 머신을 지원하여 공연 아카이브 및 뮤직비디오 촬영에 최적화되었습니다.
+              </p>
+              <div class="concept-footer">
+                <span class="concept-price">₩110,000 / 시간</span>
+                <a href="/reservation.html?room=roomD" class="concept-link">이 룸 예약하기 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Carousel (Dark Monograph Band with photo1..photo5) -->
+    <section id="portfolio" class="section-block section-dark">
+      <div class="inner">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">SELECTED PORTFOLIO</p>
+            <h2 class="section-title">THE STUDIO에서 완성된 아카이브 작품</h2>
+          </div>
+
+          <div class="carousel-header-controls">
+            <button type="button" id="carouselPrev" class="carousel-arrow-btn" aria-label="이전 포트폴리오">
+              <img src="/assets/aistudio/pre_c133a7da.png" alt="이전" />
+            </button>
+            <button type="button" id="carouselNext" class="carousel-arrow-btn" aria-label="다음 포트폴리오">
+              <img src="/assets/aistudio/next_2f968d78.png" alt="다음" />
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-viewport" id="portfolioCarousel">
+          <div class="carousel-track" id="carouselTrack">
+            <article class="portfolio-slide js-lightbox-trigger"
+                     data-src="/assets/aistudio/photo1_25e747d1.jpg"
+                     data-title="어쿠스틱 공명: 스트링의 결"
+                     data-meta="Room D · 85mm F1.8 · 1/200s · ISO 100">
+              <div class="portfolio-media">
+                <img src="/assets/aistudio/photo1_25e747d1.jpg" alt="어두운 배경 위 클로즈업된 어쿠스틱 기타 현" />
+              </div>
+              <div class="portfolio-caption">
+                <p class="portfolio-meta">Product &amp; Instrument · Room D</p>
+                <h3 class="portfolio-title">어쿠스틱 공명: 스트링의 결</h3>
+              </div>
+            </article>
+
+            <article class="portfolio-slide js-lightbox-trigger"
+                     data-src="/assets/aistudio/photo2_fc384499.jpg"
+                     data-title="블랙 &amp; 골드 브라스 리플렉션"
+                     data-meta="Room D · 50mm F4.0 · 1/160s · ISO 100">
+              <div class="portfolio-media">
+                <img src="/assets/aistudio/photo2_fc384499.jpg" alt="블랙 유광 바닥에 반사된 블랙 앤 골드 색소폰" />
+              </div>
+              <div class="portfolio-caption">
+                <p class="portfolio-meta">Commercial Still · Room D</p>
+                <h3 class="portfolio-title">블랙 &amp; 골드 브라스 리플렉션</h3>
+              </div>
+            </article>
+
+            <article class="portfolio-slide js-lightbox-trigger"
+                     data-src="/assets/aistudio/photo3_3dae65d5.jpg"
+                     data-title="스튜디오 보컬 세션 오브제"
+                     data-meta="Room D · 35mm F2.8 · 1/125s · ISO 200">
+              <div class="portfolio-media">
+                <img src="/assets/aistudio/photo3_3dae65d5.jpg" alt="빈티지 실버 콘덴서 마이크와 스튜디오 헤드폰" />
+              </div>
+              <div class="portfolio-caption">
+                <p class="portfolio-meta">Editorial Object · Room D</p>
+                <h3 class="portfolio-title">스튜디오 보컬 세션 오브제</h3>
+              </div>
+            </article>
+
+            <article class="portfolio-slide js-lightbox-trigger"
+                     data-src="/assets/aistudio/photo4_2e52831d.jpg"
+                     data-title="실버 플루트 모노크롬 매크로"
+                     data-meta="Room C · 105mm Macro F2.8 · ISO 160">
+              <div class="portfolio-media">
+                <img src="/assets/aistudio/photo4_2e52831d.jpg" alt="세피아 톤의 심도 얕은 실버 플루트 키 클로즈업" />
+              </div>
+              <div class="portfolio-caption">
+                <p class="portfolio-meta">Macro Study · Room C</p>
+                <h3 class="portfolio-title">실버 플루트 모노크롬 매크로</h3>
+              </div>
+            </article>
+
+            <article class="portfolio-slide js-lightbox-trigger"
+                     data-src="/assets/aistudio/photo5_e159c128.jpg"
+                     data-title="메탈릭 크래프트 키 메커니즘"
+                     data-meta="Room D · 90mm Macro F5.6 · ISO 100">
+              <div class="portfolio-media">
+                <img src="/assets/aistudio/photo5_e159c128.jpg" alt="정밀한 금속 질감이 드러난 실버 플루트 바디" />
+              </div>
+              <div class="portfolio-caption">
+                <p class="portfolio-meta">High-Contrast Studio · Room D</p>
+                <h3 class="portfolio-title">메탈릭 크래프트 키 메커니즘</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="carousel-dots" id="carouselDots" aria-label="슬라이드 페이지네이션"></div>
+      </div>
+    </section>
+
+    <!-- Location & Direct Reservation CTA -->
+    <section id="location" class="section-block">
+      <div class="inner">
+        <div class="location-grid">
+          <div class="location-info-card">
+            <div>
+              <p class="section-kicker">LOCATION &amp; CONTACT</p>
+              <h2 class="section-title">스튜디오 이용 및 오시는 길</h2>
+              <dl class="info-dl">
+                <div class="info-row">
+                  <dt>주소</dt>
+                  <dd>서울특별시 마포구 연남로 128, 더 스튜디오 빌딩 1–2F</dd>
+                </div>
+                <div class="info-row">
+                  <dt>운영시간</dt>
+                  <dd>매일 09:00 – 22:00 (사전 예약 시 심야 촬영 가능)</dd>
+                </div>
+                <div class="info-row">
+                  <dt>문의전화</dt>
+                  <dd>02-555-0192 / studio@thestudio.kr</dd>
+                </div>
+                <div class="info-row">
+                  <dt>주차안내</dt>
+                  <dd>건물 전면 전용 주차 8대 무료 지원 (촬영 장비 하역 리프트 완비)</dd>
+                </div>
+              </dl>
+            </div>
+            <div>
+              <a href="/intro.html" class="btn-outline">장비 및 요금표 전체 보기</a>
+            </div>
+          </div>
+
+          <div class="cta-banner-card">
+            <img src="/assets/aistudio/sub_reservation_24732dea.jpg" alt="따뜻한 무대 조명이 켜진 THE STUDIO 예약 안내 배너" />
+            <div class="cta-banner-scrim" aria-hidden="true"></div>
+            <div class="cta-banner-content">
+              <h2 class="cta-banner-title">원하는 날짜와 컨셉 룸을 바로 예약하세요</h2>
+              <p class="cta-banner-desc">
+                촬영 룸과 추가 조명 옵션을 선택하면 예상 대관료를 즉시 확인하고 간편하게 예약을 접수할 수 있습니다.
+              </p>
+              <a href="/reservation.html" class="btn-accent">촬영 예약 페이지로 이동</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="inner">
+      <div class="footer-top">
+        <div>
+          <p class="footer-brand">THE STUDIO</p>
+          <p class="footer-info">
+            서울특별시 마포구 연남로 128 더 스튜디오 빌딩 · 사업자등록번호 105-87-49201<br />
+            Tel. 02-555-0192 · E-mail. studio@thestudio.kr
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="하단 메뉴">
+          <a href="/index.html">홈</a>
+          <a href="/intro.html">스튜디오 소개</a>
+          <a href="/reservation.html">촬영 예약</a>
+          <a href="#location">오시는 길</a>
+        </nav>
+
+        <div class="footer-sns" aria-label="소셜 미디어">
+          <a href="#portfolio" class="sns-link" aria-label="블로그 바로가기">
+            <img src="/assets/aistudio/blog_26e92532.png" alt="Blog" />
+          </a>
+          <a href="#portfolio" class="sns-link" aria-label="페이스북 바로가기">
+            <img src="/assets/aistudio/facebook_e1085f1d.png" alt="Facebook" />
+          </a>
+          <a href="#portfolio" class="sns-link" aria-label="인스타그램 바로가기">
+            <img src="/assets/aistudio/instagram_93fd9955.png" alt="Instagram" />
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 THE STUDIO. All rights reserved.</p>
+        <p>Rental Photo &amp; Film Production Studio</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="studioLightbox" class="lightbox-overlay" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <button type="button" id="lightboxClose" class="lightbox-close" aria-label="이미지 닫기">&times;</button>
+      <div class="lightbox-img-wrap">
+        <img id="lightboxImage" src="" alt="" />
+      </div>
+      <div class="lightbox-caption">
+        <div>
+          <p id="lightboxMeta" class="lightbox-meta"></p>
+          <h3 id="lightboxTitle" class="lightbox-title"></h3>
+        </div>
+        <a href="/reservation.html" class="btn-accent">촬영 문의하기</a>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" id="scrollTopBtn" class="scroll-top-btn" aria-label="페이지 맨 위로">TOP</button>
+
+  <script src="/js/jquery.min.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
